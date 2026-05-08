@@ -1,0 +1,14 @@
+## Build & generated
+build/
+DerivedData/
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+
+## xcodegen output (regenerable from project.yml)
+Dictation.xcodeproj/
+
+## macOS
+.DS_Store
+
+## Personal walkthroughs
+FOR*.md
